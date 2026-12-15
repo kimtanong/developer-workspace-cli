@@ -4,6 +4,17 @@
 
 A local project readiness checklist. Inspects expected project files, optionally checks the presence of developer executables, and prints JSON for onboarding or CI. Does not install software, execute commands, inspect secrets, or modify the workspace.
 
+## Install from source
+
+From a cloned repository in a virtual environment:
+
+```sh
+python -m pip install .
+workspace-check . --require README.md --require LICENSE --tool git
+```
+
+Versioned distributions are available from [GitHub Releases](https://github.com/kimtanong/developer-workspace-cli/releases) after package checks succeed. PyPI publication is pending.
+
 ## Usage
 
 Python 3.9+; standard library only.

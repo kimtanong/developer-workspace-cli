@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "developer-workspace-cli"
+dynamic = ["version"]
+description = "Read-only project file and executable readiness checks."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+maintainers = [{name = "Kim Angelo Tanong"}]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Topic :: Utilities"]
+
+[project.urls]
+Homepage = "https://github.com/kimtanong/developer-workspace-cli"
+Issues = "https://github.com/kimtanong/developer-workspace-cli/issues"
+
+[project.scripts]
+workspace-check = "developer_workspace_cli.workspace:main"
+
+[tool.setuptools]
+packages = ["developer_workspace_cli"]
+
+[tool.setuptools.dynamic]
+version = {file = ["VERSION"]}

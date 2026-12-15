@@ -1,3 +1,11 @@
+# v0.2.0 — Installable package preview
+
+- Installable CLI and importable workspace inspection function.
+- Build, distribution checks and installed-wheel verification.
+- Trusted Publisher workflow with registration gate; PyPI publication pending.
+
+---
+
 # v0.1.0 — Initial preview
 
 Read-only workspace readiness checks and JSON reporting.
