@@ -11,11 +11,13 @@ requires-python = ">=3.9"
 license = "MIT"
 license-files = ["LICENSE"]
 maintainers = [{name = "Kim Angelo Tanong"}]
+keywords = ["cli","developer-tools","onboarding","workspace","automation"]
 classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Topic :: Utilities"]
 
 [project.urls]
 Homepage = "https://github.com/kimtanong/developer-workspace-cli"
 Issues = "https://github.com/kimtanong/developer-workspace-cli/issues"
+Documentation = "https://github.com/kimtanong/developer-workspace-cli#readme"
 
 [project.scripts]
 workspace-check = "developer_workspace_cli.workspace:main"
